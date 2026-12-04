@@ -1,0 +1,15 @@
+{
+ "name": "Counselling for Toads \u00b7 Study Companion",
+ "short_name": "Counselling for Toads",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f7f6ef",
+ "theme_color": "#5b7a3a",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

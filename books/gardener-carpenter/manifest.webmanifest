@@ -1,0 +1,15 @@
+{
+ "name": "The Gardener and the Carpenter \u00b7 Study Companion",
+ "short_name": "Gardener & Carpenter",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f7f6ef",
+ "theme_color": "#4f7a4a",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "Cancer: The Truth \u00b7 Study Companion",
+ "short_name": "Cancer: The Truth",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f5f6fa",
+ "theme_color": "#3b4f7a",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "The Sleep Revolution \u00b7 Study Companion",
+ "short_name": "The Sleep Revolution",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f5f6fa",
+ "theme_color": "#34406e",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

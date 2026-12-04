@@ -1,0 +1,652 @@
+{
+ "version": 1,
+ "books": {
+  "teen-anxiety-workbook": {
+   "title_en": "The Anxiety Workbook for Teens",
+   "title_zh": "青少年焦虑练习册",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-anxiety-workbook/downloads/notebook-zh.pdf"
+   },
+   "audio": [
+    {
+     "ep": "overview",
+     "lang": "zh",
+     "bytes": 10907669,
+     "title_en": "Overview: what the book offers and how to use it",
+     "title_zh": "全书概览：焦虑能不能消灭，这本书怎么用",
+     "url": "https://veryvisa.github.io/bml-audio-teen-anxiety-workbook/zh/overview.m4a"
+    },
+    {
+     "ep": "e2",
+     "lang": "zh",
+     "bytes": 8866425,
+     "title_en": "Part 1: Understanding anxiety",
+     "title_zh": "第一部分：认识焦虑",
+     "url": "https://veryvisa.github.io/bml-audio-teen-anxiety-workbook/zh/e2.m4a"
+    },
+    {
+     "ep": "e3",
+     "lang": "zh",
+     "bytes": 6759545,
+     "title_en": "Part 2: Changing how you think",
+     "title_zh": "第二部分：换个想法",
+     "url": "https://veryvisa.github.io/bml-audio-teen-anxiety-workbook/zh/e3.m4a"
+    },
+    {
+     "ep": "e4",
+     "lang": "zh",
+     "bytes": 4867579,
+     "title_en": "Part 3: Say it, write it, look after your body",
+     "title_zh": "第三部分：说出来、写出来、照顾身体",
+     "url": "https://veryvisa.github.io/bml-audio-teen-anxiety-workbook/zh/e4.m4a"
+    },
+    {
+     "ep": "e5",
+     "lang": "zh",
+     "bytes": 7474957,
+     "title_en": "Part 4: Calming body and mind",
+     "title_zh": "第四部分：让身体和心静下来",
+     "url": "https://veryvisa.github.io/bml-audio-teen-anxiety-workbook/zh/e5.m4a"
+    },
+    {
+     "ep": "e6",
+     "lang": "zh",
+     "bytes": 8061663,
+     "title_en": "Part 5: Putting your days in order",
+     "title_zh": "第五部分：把日子理顺",
+     "url": "https://veryvisa.github.io/bml-audio-teen-anxiety-workbook/zh/e6.m4a"
+    },
+    {
+     "ep": "e7",
+     "lang": "zh",
+     "bytes": 6861907,
+     "title_en": "Part 6: Hard moments and what comes after",
+     "title_zh": "第六部分：难关时刻与往后",
+     "url": "https://veryvisa.github.io/bml-audio-teen-anxiety-workbook/zh/e7.m4a"
+    },
+    {
+     "ep": "e8",
+     "lang": "zh",
+     "bytes": 5497882,
+     "title_en": "How the workbook is built and how to read it",
+     "title_zh": "这本练习册怎么读",
+     "url": "https://veryvisa.github.io/bml-audio-teen-anxiety-workbook/zh/e8.m4a"
+    }
+   ],
+   "audio_repos": [
+    "veryvisa/bml-audio-teen-anxiety-workbook"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-teen-anxiety-workbook",
+   "selftest": "https://veryvisa.github.io/bml-audio-teen-anxiety-workbook/_selftest/tone.m4a"
+  },
+  "teen-selfesteem-workbook": {
+   "title_en": "The Self-Esteem Workbook for Teens",
+   "title_zh": "青少年自尊练习册",
+   "pdf": {
+    "cards-bi.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/cards-bi.pdf",
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/cards-zh.pdf",
+    "chapters-bi.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/chapters-bi.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/chapters-zh.pdf",
+    "map-bw-bi.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/map-bw-bi.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/map-bw-zh.pdf",
+    "map-color-bi.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/map-color-bi.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/map-color-zh.pdf",
+    "methods-bi.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/methods-bi.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/methods-zh.pdf",
+    "notebook-bi.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/notebook-bi.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-teen-selfesteem-workbook/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-teen-selfesteem-workbook"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-teen-selfesteem-workbook",
+   "selftest": "https://veryvisa.github.io/bml-audio-teen-selfesteem-workbook/_selftest/tone.m4a"
+  },
+  "gardener-carpenter": {
+   "title_en": "The Gardener and the Carpenter",
+   "title_zh": "园丁与木匠",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-gardener-carpenter/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-gardener-carpenter"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-gardener-carpenter",
+   "selftest": "https://veryvisa.github.io/bml-audio-gardener-carpenter/_selftest/tone.m4a"
+  },
+  "rest-pang": {
+   "title_en": "Rest: Why You Get More Done When You Work Less",
+   "title_zh": "科学休息",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-rest-pang/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-rest-pang"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-rest-pang",
+   "selftest": "https://veryvisa.github.io/bml-audio-rest-pang/_selftest/tone.m4a"
+  },
+  "sleep-r90": {
+   "title_en": "Sleep (R90)",
+   "title_zh": "睡眠革命",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-r90/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-sleep-r90"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-sleep-r90",
+   "selftest": "https://veryvisa.github.io/bml-audio-sleep-r90/_selftest/tone.m4a"
+  },
+  "health-rumours": {
+   "title_en": "Let's Crush the Health Rumours in Your Social Feed",
+   "title_zh": "一起来粉碎朋友圈养生谣言",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-health-rumours/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-health-rumours"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-health-rumours",
+   "selftest": "https://veryvisa.github.io/bml-audio-health-rumours/_selftest/tone.m4a"
+  },
+  "adler-children": {
+   "title_en": "The Education of Children",
+   "title_zh": "儿童教育心理学",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-adler-children/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-adler-children"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-adler-children",
+   "selftest": "https://veryvisa.github.io/bml-audio-adler-children/_selftest/tone.m4a"
+  },
+  "mindspan-diet": {
+   "title_en": "The Mindspan Diet",
+   "title_zh": "长寿的基因",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-mindspan-diet/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-mindspan-diet"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-mindspan-diet",
+   "selftest": "https://veryvisa.github.io/bml-audio-mindspan-diet/_selftest/tone.m4a"
+  },
+  "end-insomnia-struggle": {
+   "title_en": "End the Insomnia Struggle",
+   "title_zh": "干掉失眠",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-end-insomnia-struggle/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-end-insomnia-struggle"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-end-insomnia-struggle",
+   "selftest": "https://veryvisa.github.io/bml-audio-end-insomnia-struggle/_selftest/tone.m4a"
+  },
+  "counselling-toads": {
+   "title_en": "Counselling for Toads",
+   "title_zh": "蛤蟆先生去看心理医生",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-counselling-toads/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-counselling-toads"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-counselling-toads",
+   "selftest": "https://veryvisa.github.io/bml-audio-counselling-toads/_selftest/tone.m4a"
+  },
+  "pet-parents": {
+   "title_en": "Parent Effectiveness Training",
+   "title_zh": "P.E.T.父母效能训练",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-pet-parents/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-pet-parents"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-pet-parents",
+   "selftest": "https://veryvisa.github.io/bml-audio-pet-parents/_selftest/tone.m4a"
+  },
+  "obstetrician-notes": {
+   "title_en": "Notes of a Male Obstetrician",
+   "title_zh": "产科男医生手记",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-obstetrician-notes/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-obstetrician-notes"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-obstetrician-notes",
+   "selftest": "https://veryvisa.github.io/bml-audio-obstetrician-notes/_selftest/tone.m4a"
+  },
+  "overcoming-fatigue": {
+   "title_en": "Overcoming Chronic Fatigue",
+   "title_zh": "疲劳自救手册",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-overcoming-fatigue/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-overcoming-fatigue"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-overcoming-fatigue",
+   "selftest": "https://veryvisa.github.io/bml-audio-overcoming-fatigue/_selftest/tone.m4a"
+  },
+  "emotional-brain": {
+   "title_en": "The Emotional Life of Your Brain",
+   "title_zh": "大脑的情绪生活",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-emotional-brain/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-emotional-brain"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-emotional-brain",
+   "selftest": "https://veryvisa.github.io/bml-audio-emotional-brain/_selftest/tone.m4a"
+  },
+  "social-thinking": {
+   "title_en": "Who Am I? Social Thinking",
+   "title_zh": "我是谁：心理学实证研究社会思维",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-social-thinking/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-social-thinking"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-social-thinking",
+   "selftest": "https://veryvisa.github.io/bml-audio-social-thinking/_selftest/tone.m4a"
+  },
+  "lifelong-growth": {
+   "title_en": "Growing Up Alongside Your Child",
+   "title_zh": "陪孩子终身成长",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-lifelong-growth/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-lifelong-growth"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-lifelong-growth",
+   "selftest": "https://veryvisa.github.io/bml-audio-lifelong-growth/_selftest/tone.m4a"
+  },
+  "gifted-child": {
+   "title_en": "The Drama of the Gifted Child",
+   "title_zh": "与原生家庭和解",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-gifted-child/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-gifted-child"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-gifted-child",
+   "selftest": "https://veryvisa.github.io/bml-audio-gifted-child/_selftest/tone.m4a"
+  },
+  "cancer-new-knowledge": {
+   "title_en": "Cancer: New Knowledge",
+   "title_zh": "癌症·新知",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-new-knowledge/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-cancer-new-knowledge"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-cancer-new-knowledge",
+   "selftest": "https://veryvisa.github.io/bml-audio-cancer-new-knowledge/_selftest/tone.m4a"
+  },
+  "cancer-truth": {
+   "title_en": "Cancer: The Truth",
+   "title_zh": "癌症·真相",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-cancer-truth/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-cancer-truth"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-cancer-truth",
+   "selftest": "https://veryvisa.github.io/bml-audio-cancer-truth/_selftest/tone.m4a"
+  },
+  "sleep-revolution": {
+   "title_en": "The Sleep Revolution",
+   "title_zh": "拯救你的睡眠",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-sleep-revolution/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-sleep-revolution"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-sleep-revolution",
+   "selftest": "https://veryvisa.github.io/bml-audio-sleep-revolution/_selftest/tone.m4a"
+  },
+  "first-year-baby-care": {
+   "title_en": "DXY Mama: The First Year",
+   "title_zh": "丁香妈妈科学养育",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-year-baby-care/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-first-year-baby-care"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-first-year-baby-care",
+   "selftest": "https://veryvisa.github.io/bml-audio-first-year-baby-care/_selftest/tone.m4a"
+  },
+  "absurd-medicine-china": {
+   "title_en": "A History of Absurd Medicine: China",
+   "title_zh": "荒诞医学史·中国篇",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-absurd-medicine-china/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-absurd-medicine-china"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-absurd-medicine-china",
+   "selftest": "https://veryvisa.github.io/bml-audio-absurd-medicine-china/_selftest/tone.m4a"
+  },
+  "emperor-of-maladies": {
+   "title_en": "The Emperor of All Maladies",
+   "title_zh": "众病之王：癌症传",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-emperor-of-maladies/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-emperor-of-maladies"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-emperor-of-maladies",
+   "selftest": "https://veryvisa.github.io/bml-audio-emperor-of-maladies/_selftest/tone.m4a"
+  },
+  "first-aid-before-ambulance": {
+   "title_en": "First Aid: One Step Ahead of the Doctor",
+   "title_zh": "急救，比医生快一步",
+   "pdf": {
+    "cards-en.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/cards-en.pdf",
+    "cards-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/cards-zh.pdf",
+    "chapters-en.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/chapters-en.pdf",
+    "chapters-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/chapters-zh.pdf",
+    "map-bw-en.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/map-bw-en.pdf",
+    "map-bw-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/map-bw-zh.pdf",
+    "map-color-en.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/map-color-en.pdf",
+    "map-color-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/map-color-zh.pdf",
+    "methods-en.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/methods-en.pdf",
+    "methods-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/methods-zh.pdf",
+    "notebook-en.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/notebook-en.pdf",
+    "notebook-zh.pdf": "https://veryvisa.github.io/bml-pdf-first-aid-before-ambulance/downloads/notebook-zh.pdf"
+   },
+   "audio": [],
+   "audio_repos": [
+    "veryvisa/bml-audio-first-aid-before-ambulance"
+   ],
+   "pdf_repo": "veryvisa/bml-pdf-first-aid-before-ambulance",
+   "selftest": "https://veryvisa.github.io/bml-audio-first-aid-before-ambulance/_selftest/tone.m4a"
+  }
+ }
+}

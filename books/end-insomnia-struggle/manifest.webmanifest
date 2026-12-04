@@ -1,0 +1,15 @@
+{
+ "name": "End the Insomnia Struggle \u00b7 Study Companion",
+ "short_name": "Insomnia Struggle",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f6f6fa",
+ "theme_color": "#4a5a8c",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

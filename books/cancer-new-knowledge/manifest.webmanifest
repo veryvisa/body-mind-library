@@ -1,0 +1,15 @@
+{
+ "name": "Cancer: New Knowledge \u00b7 Study Companion",
+ "short_name": "Cancer: New Knowledge",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f5f8f4",
+ "theme_color": "#2f6b5a",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

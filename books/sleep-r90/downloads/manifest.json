@@ -1,0 +1,86 @@
+{
+ "cards-en.pdf": {
+  "pages": 10,
+  "footer_min_in": 0.711,
+  "footer_max_in": 0.711,
+  "bytes": 310336,
+  "landscape": false
+ },
+ "cards-zh.pdf": {
+  "pages": 10,
+  "footer_min_in": 0.666,
+  "footer_max_in": 0.666,
+  "bytes": 708296,
+  "landscape": false
+ },
+ "chapters-en.pdf": {
+  "pages": 11,
+  "footer_min_in": 0.711,
+  "footer_max_in": 0.711,
+  "bytes": 246200,
+  "landscape": false
+ },
+ "chapters-zh.pdf": {
+  "pages": 11,
+  "footer_min_in": 0.666,
+  "footer_max_in": 0.666,
+  "bytes": 1203915,
+  "landscape": false
+ },
+ "map-bw-en.pdf": {
+  "pages": 1,
+  "footer_min_in": 0.708,
+  "footer_max_in": 0.708,
+  "bytes": 83999,
+  "landscape": true
+ },
+ "map-bw-zh.pdf": {
+  "pages": 1,
+  "footer_min_in": 0.663,
+  "footer_max_in": 0.663,
+  "bytes": 333887,
+  "landscape": true
+ },
+ "map-color-en.pdf": {
+  "pages": 1,
+  "footer_min_in": 0.708,
+  "footer_max_in": 0.708,
+  "bytes": 75591,
+  "landscape": true
+ },
+ "map-color-zh.pdf": {
+  "pages": 1,
+  "footer_min_in": 0.663,
+  "footer_max_in": 0.663,
+  "bytes": 325497,
+  "landscape": true
+ },
+ "methods-en.pdf": {
+  "pages": 13,
+  "footer_min_in": 0.711,
+  "footer_max_in": 0.711,
+  "bytes": 173945,
+  "landscape": false
+ },
+ "methods-zh.pdf": {
+  "pages": 13,
+  "footer_min_in": 0.666,
+  "footer_max_in": 0.666,
+  "bytes": 820005,
+  "landscape": false
+ },
+ "notebook-en.pdf": {
+  "pages": 12,
+  "footer_min_in": 0.711,
+  "footer_max_in": 0.711,
+  "bytes": 114612,
+  "landscape": false
+ },
+ "notebook-zh.pdf": {
+  "pages": 12,
+  "footer_min_in": 0.666,
+  "footer_max_in": 0.666,
+  "bytes": 461172,
+  "landscape": false
+ }
+}

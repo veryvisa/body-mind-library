@@ -1,0 +1,15 @@
+{
+ "name": "Rest \u00b7 Study Companion",
+ "short_name": "Rest",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f4f7f6",
+ "theme_color": "#3f7d86",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

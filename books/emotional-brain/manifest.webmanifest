@@ -1,0 +1,15 @@
+{
+ "name": "The Emotional Life of Your Brain \u00b7 Study Companion",
+ "short_name": "Emotional Life of Your Brain",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f4f7f5",
+ "theme_color": "#2f6b63",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

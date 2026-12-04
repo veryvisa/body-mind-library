@@ -1,0 +1,15 @@
+{
+ "name": "Parent Effectiveness Training \u00b7 Study Companion",
+ "short_name": "Parent Effectiveness Training",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f4f7f9",
+ "theme_color": "#2f6f8f",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

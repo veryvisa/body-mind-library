@@ -1,0 +1,15 @@
+{
+ "name": "Crushing Health Rumours \u00b7 Study Companion",
+ "short_name": "Health Rumours",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#fbf6f0",
+ "theme_color": "#b5532f",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

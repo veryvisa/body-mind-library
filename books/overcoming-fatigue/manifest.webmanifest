@@ -1,0 +1,15 @@
+{
+ "name": "Overcoming Chronic Fatigue \u00b7 Study Companion",
+ "short_name": "Overcoming Chronic Fatigue",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f6f6f2",
+ "theme_color": "#5b6b8c",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

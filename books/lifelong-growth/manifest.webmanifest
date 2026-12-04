@@ -1,0 +1,15 @@
+{
+ "name": "Growing Up Alongside Your Child \u00b7 Study Companion",
+ "short_name": "Growing Up Alongside Your Child",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#f8f8f0",
+ "theme_color": "#4f7a3a",
+ "icons": [
+  {
+   "src": "img/cat-read.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
